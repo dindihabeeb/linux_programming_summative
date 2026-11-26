@@ -1,0 +1,21 @@
+# compiled binaries (rebuild with make / run.sh / setup.py)
+# question1/program and question1/program_debug are deliverables: kept
+question2/sensor
+question4/library
+question5/server
+question5/server_unsafe
+question5/client
+question5/race_test
+*.o
+*.so
+build/
+__pycache__/
+
+# generated at run time (copies of the evidence are in results/)
+question4/reservations.log
+question5/server.log
+question5/registrations.csv
+.DS_Store
+
+# personal notes, not part of the submission
+video_script.md
