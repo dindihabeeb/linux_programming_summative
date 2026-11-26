@@ -1,0 +1,92 @@
+[  0.00s] Main    : library opens. queue capacity 5, 15 reservations to process
+[  0.00s] Staff   : queue EMPTY, waiting for requests
+[  1.00s] Student : submitted reservation #1  (book 102)   queue 1/5
+[  1.00s] Staff   : processing reservation #1  (book 102)  queue 0/5
+[  2.01s] Student : submitted reservation #2  (book 119)   queue 1/5
+[  3.01s] Student : submitted reservation #3  (book 113)   queue 2/5
+[  4.00s] Monitor : ---- periodic report ----
+[  4.00s] Monitor :   submitted 3 | processed 0 | approved 0 | rejected 0 | queue size 2/5
+[  4.00s] Staff   : reservation #1  APPROVED (book 102 is available)
+[  4.00s] Staff   : processing reservation #2  (book 119)  queue 1/5
+[  4.01s] Student : submitted reservation #4  (book 104)   queue 2/5
+[  5.02s] Student : submitted reservation #5  (book 117)   queue 3/5
+[  6.02s] Student : submitted reservation #6  (book 125)   queue 4/5
+[  7.01s] Staff   : reservation #2  REJECTED (book 119 is unavailable)
+[  7.01s] Staff   : processing reservation #3  (book 113)  queue 3/5
+[  7.03s] Student : submitted reservation #7  (book 120)   queue 4/5
+[  8.00s] Monitor : ---- periodic report ----
+[  8.00s] Monitor :   submitted 7 | processed 2 | approved 1 | rejected 1 | queue size 4/5
+[  8.03s] Student : submitted reservation #8  (book 134)   queue 5/5
+[  9.04s] Student : queue FULL (5/5), waiting for space
+[ 10.01s] Staff   : reservation #3  REJECTED (book 113 is unavailable)
+[ 10.01s] Staff   : processing reservation #4  (book 104)  queue 4/5
+[ 10.01s] Student : space available (4/5), continuing
+[ 10.01s] Student : submitted reservation #9  (book 106)   queue 5/5
+[ 11.02s] Student : queue FULL (5/5), waiting for space
+[ 12.01s] Monitor : ---- periodic report ----
+[ 12.01s] Monitor :   submitted 9 | processed 3 | approved 1 | rejected 2 | queue size 5/5
+[ 13.01s] Staff   : reservation #4  APPROVED (book 104 is available)
+[ 13.01s] Staff   : processing reservation #5  (book 117)  queue 4/5
+[ 13.01s] Student : space available (4/5), continuing
+[ 13.01s] Student : submitted reservation #10 (book 115)   queue 5/5
+[ 14.02s] Student : queue FULL (5/5), waiting for space
+[ 16.00s] Monitor : ---- periodic report ----
+[ 16.00s] Monitor :   submitted 10 | processed 4 | approved 2 | rejected 2 | queue size 5/5
+[ 16.02s] Staff   : reservation #5  REJECTED (book 117 is unavailable)
+[ 16.02s] Staff   : processing reservation #6  (book 125)  queue 4/5
+[ 16.02s] Student : space available (4/5), continuing
+[ 16.02s] Student : submitted reservation #11 (book 148)   queue 5/5
+[ 17.02s] Student : queue FULL (5/5), waiting for space
+[ 19.02s] Staff   : reservation #6  REJECTED (book 125 is unavailable)
+[ 19.02s] Staff   : processing reservation #7  (book 120)  queue 4/5
+[ 19.02s] Student : space available (4/5), continuing
+[ 19.02s] Student : submitted reservation #12 (book 109)   queue 5/5
+[ 20.01s] Monitor : ---- periodic report ----
+[ 20.01s] Monitor :   submitted 12 | processed 6 | approved 2 | rejected 4 | queue size 5/5
+[ 20.02s] Student : queue FULL (5/5), waiting for space
+[ 22.02s] Staff   : reservation #7  APPROVED (book 120 is available)
+[ 22.02s] Staff   : processing reservation #8  (book 134)  queue 4/5
+[ 22.02s] Student : space available (4/5), continuing
+[ 22.02s] Student : submitted reservation #13 (book 129)   queue 5/5
+[ 23.02s] Student : queue FULL (5/5), waiting for space
+[ 24.01s] Monitor : ---- periodic report ----
+[ 24.01s] Monitor :   submitted 13 | processed 7 | approved 3 | rejected 4 | queue size 5/5
+[ 25.03s] Staff   : reservation #8  APPROVED (book 134 is available)
+[ 25.03s] Staff   : processing reservation #9  (book 106)  queue 4/5
+[ 25.03s] Student : space available (4/5), continuing
+[ 25.03s] Student : submitted reservation #14 (book 136)   queue 5/5
+[ 26.03s] Student : queue FULL (5/5), waiting for space
+[ 28.01s] Monitor : ---- periodic report ----
+[ 28.01s] Monitor :   submitted 14 | processed 8 | approved 4 | rejected 4 | queue size 5/5
+[ 28.03s] Staff   : reservation #9  APPROVED (book 106 is available)
+[ 28.03s] Staff   : processing reservation #10 (book 115)  queue 4/5
+[ 28.03s] Student : space available (4/5), continuing
+[ 28.03s] Student : submitted reservation #15 (book 127)   queue 5/5
+[ 28.03s] Student : all 15 reservations submitted, thread exits
+[ 31.04s] Staff   : reservation #10 REJECTED (book 115 is unavailable)
+[ 31.04s] Staff   : processing reservation #11 (book 148)  queue 4/5
+[ 32.01s] Monitor : ---- periodic report ----
+[ 32.01s] Monitor :   submitted 15 | processed 10 | approved 5 | rejected 5 | queue size 4/5
+[ 34.05s] Staff   : reservation #11 APPROVED (book 148 is available)
+[ 34.05s] Staff   : processing reservation #12 (book 109)  queue 3/5
+[ 36.01s] Monitor : ---- periodic report ----
+[ 36.01s] Monitor :   submitted 15 | processed 11 | approved 6 | rejected 5 | queue size 3/5
+[ 37.05s] Staff   : reservation #12 REJECTED (book 109 is unavailable)
+[ 37.05s] Staff   : processing reservation #13 (book 129)  queue 2/5
+[ 40.01s] Monitor : ---- periodic report ----
+[ 40.01s] Monitor :   submitted 15 | processed 12 | approved 6 | rejected 6 | queue size 2/5
+[ 40.06s] Staff   : reservation #13 REJECTED (book 129 is unavailable)
+[ 40.06s] Staff   : processing reservation #14 (book 136)  queue 1/5
+[ 43.06s] Staff   : reservation #14 APPROVED (book 136 is available)
+[ 43.06s] Staff   : processing reservation #15 (book 127)  queue 0/5
+[ 44.00s] Monitor : ---- periodic report ----
+[ 44.00s] Monitor :   submitted 15 | processed 14 | approved 7 | rejected 7 | queue size 0/5
+[ 46.07s] Staff   : reservation #15 REJECTED (book 127 is unavailable)
+[ 46.07s] Staff   : queue empty and student done, thread exits
+[ 46.07s] Monitor : stop requested, thread exits
+[ 46.07s] Main    : ---- final statistics ----
+[ 46.07s] Main    :   submitted 15 | processed 15 | approved 7 | rejected 8 | queue size 0/5
+[ 46.07s] Summary : student waited on a full queue 7 time(s), staff waited on an empty queue 1 time(s)
+[ 46.07s] Summary : largest queue size 5/5, average time in queue 10.74 s
+[ 46.07s] Check   : all 15 submitted and processed, approved + rejected = processed, queue never above capacity: OK
+[ 46.07s] Main    : all threads joined, resources released. Library closed.
