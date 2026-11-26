@@ -1,0 +1,88 @@
+[02:56:05.011] Server listening on port 9090 (idle timeout 120 s, 0 registration(s) restored from registrations.csv)  ** UNSAFE BUILD: NO EVENT LOCKS **
+[02:56:05.012] ID   Event                  Capacity Registered  Students
+[02:56:05.013] 101  AI Workshop                   5          0  
+[02:56:05.013] 102  Cybersecurity Seminar         4          0  
+[02:56:05.013] 103  Research Conference           6          0  
+[02:56:05.514] Client connected from 127.0.0.1:43416 (slot 0)
+[02:56:05.514] Connected clients: 1 [ ? ]
+[02:56:05.514] Client connected from 127.0.0.1:43422 (slot 1)
+[02:56:05.514] Connected clients: 2 [ ? ? ]
+[02:56:05.514] AUTH ok: S1001 (Amina Uwase)
+[02:56:05.514] Client connected from 127.0.0.1:43432 (slot 2)
+[02:56:05.515] Connected clients: 3 [ ? ? ? ]
+[02:56:05.514] AUTH ok: S1004 (David Nkurunziza)
+[02:56:05.515] Client connected from 127.0.0.1:43446 (slot 3)
+[02:56:05.517] Connected clients: 4 [ ? ? ? ? ]
+[02:56:05.515] AUTH ok: S1002 (Brian Otieno)
+[02:56:05.517] Client connected from 127.0.0.1:43478 (slot 4)
+[02:56:05.517] Connected clients: 5 [ ? ? ? ? ? ]
+[02:56:05.517] AUTH ok: S1005 (Esther Achieng)
+[02:56:05.517] Client connected from 127.0.0.1:43462 (slot 5)
+[02:56:05.517] Connected clients: 6 [ ? ? ? ? ? ? ]
+[02:56:05.517] AUTH ok: S1009 (Irene Wanjiru)
+[02:56:05.517] Client connected from 127.0.0.1:43492 (slot 6)
+[02:56:05.517] Connected clients: 7 [ ? ? ? ? ? ? ? ]
+[02:56:05.517] AUTH ok: S1003 (Chloe Mensah)
+[02:56:05.518] Client connected from 127.0.0.1:43508 (slot 7)
+[02:56:05.518] Connected clients: 8 [ ? ? ? ? ? ? ? ? ]
+[02:56:05.518] AUTH ok: S1010 (Joseph Habimana)
+[02:56:05.518] Client connected from 127.0.0.1:43510 (slot 8)
+[02:56:05.518] Connected clients: 9 [ ? ? ? ? ? ? ? ? ? ]
+[02:56:05.518] AUTH ok: S1006 (Felix Mutua)
+[02:56:05.518] Client connected from 127.0.0.1:43524 (slot 9)
+[02:56:05.518] Connected clients: 10 [ ? ? ? ? ? ? ? ? ? ? ]
+[02:56:05.518] AUTH ok: S1007 (Grace Ishimwe)
+[02:56:05.518] Connected clients: 10 [ S1001 ? ? ? ? ? ? ? ? ? ]
+[02:56:05.518] AUTH ok: S1008 (Henry Okafor)
+[02:56:05.519] Connected clients: 10 [ S1001 ? ? ? S1009 ? ? ? ? ? ]
+[02:56:05.519] Connected clients: 10 [ S1001 ? S1002 ? S1009 ? ? ? ? ? ]
+[02:56:05.520] Connected clients: 10 [ S1001 ? S1002 ? S1009 S1003 ? ? ? ? ]
+[02:56:05.521] Connected clients: 10 [ S1001 S1004 S1002 ? S1009 S1003 ? ? ? ? ]
+[02:56:05.521] Connected clients: 10 [ S1001 S1004 S1002 ? S1009 S1003 S1010 ? ? ? ]
+[02:56:05.522] Connected clients: 10 [ S1001 S1004 S1002 S1005 S1009 S1003 S1010 ? ? ? ]
+[02:56:05.522] Connected clients: 10 [ S1001 S1004 S1002 S1005 S1009 S1003 S1010 S1006 ? ? ]
+[02:56:05.523] Connected clients: 10 [ S1001 S1004 S1002 S1005 S1009 S1003 S1010 S1006 S1007 ? ]
+[02:56:05.524] Connected clients: 10 [ S1001 S1004 S1002 S1005 S1009 S1003 S1010 S1006 S1007 S1008 ]
+[02:56:05.728] REGISTER S1005 -> 103 Research Conference: OK, 5 place(s) left
+[02:56:05.728] REGISTER S1007 -> 103 Research Conference: OK, 5 place(s) left
+[02:56:05.728] REGISTER S1004 -> 103 Research Conference: OK, 5 place(s) left
+[02:56:05.728] S1005 sent QUIT: session closed normally
+[02:56:05.729] REGISTER S1001 -> 103 Research Conference: OK, 5 place(s) left
+[02:56:05.728] REGISTER S1002 -> 103 Research Conference: OK, 5 place(s) left
+[02:56:05.728] S1007 sent QUIT: session closed normally
+[02:56:05.728] REGISTER S1010 -> 103 Research Conference: OK, 5 place(s) left
+[02:56:05.728] REGISTER S1003 -> 103 Research Conference: OK, 5 place(s) left
+[02:56:05.728] S1004 sent QUIT: session closed normally
+[02:56:05.728] REGISTER S1008 -> 103 Research Conference: OK, 5 place(s) left
+[02:56:05.729] Connected clients: 9 [ S1001 S1004 S1002 S1009 S1003 S1010 S1006 S1007 S1008 ]
+[02:56:05.728] REGISTER S1006 -> 103 Research Conference: OK, 5 place(s) left
+[02:56:05.729] REGISTER S1009 -> 103 Research Conference: OK, 5 place(s) left
+[02:56:05.729] S1001 sent QUIT: session closed normally
+[02:56:05.729] S1002 sent QUIT: session closed normally
+[02:56:05.729] S1010 sent QUIT: session closed normally
+[02:56:05.729] S1003 sent QUIT: session closed normally
+[02:56:05.730] S1008 sent QUIT: session closed normally
+[02:56:05.730] Connected clients: 8 [ S1001 S1004 S1002 S1009 S1003 S1010 S1006 S1008 ]
+[02:56:05.730] S1006 sent QUIT: session closed normally
+[02:56:05.731] S1009 sent QUIT: session closed normally
+[02:56:05.731] Connected clients: 7 [ S1001 S1002 S1009 S1003 S1010 S1006 S1008 ]
+[02:56:05.732] Client connected from 127.0.0.1:43530 (slot 1)
+[02:56:05.732] Connected clients: 8 [ S1001 ? S1002 S1009 S1003 S1010 S1006 S1008 ]
+[02:56:05.732] Connected clients: 7 [ ? S1002 S1009 S1003 S1010 S1006 S1008 ]
+[02:56:05.732] AUTH ok: S1001 (Amina Uwase)
+[02:56:05.732] Connected clients: 6 [ ? S1009 S1003 S1010 S1006 S1008 ]
+[02:56:05.732] Connected clients: 5 [ ? S1009 S1003 S1006 S1008 ]
+[02:56:05.733] Connected clients: 4 [ ? S1009 S1006 S1008 ]
+[02:56:05.733] Connected clients: 3 [ ? S1009 S1006 ]
+[02:56:05.733] Connected clients: 2 [ ? S1009 ]
+[02:56:05.733] Connected clients: 1 [ ? ]
+[02:56:05.733] Connected clients: 1 [ S1001 ]
+[02:56:05.774] S1001 sent QUIT: session closed normally
+[02:56:05.774] Connected clients: 0 [ ]
+[02:56:05.774] Signal 2 received: shutting down
+[02:56:05.775] All sessions closed. Final registrations:
+[02:56:05.775] ID   Event                  Capacity Registered  Students
+[02:56:05.775] 101  AI Workshop                   5          0  
+[02:56:05.775] 102  Cybersecurity Seminar         4          0  
+[02:56:05.775] 103  Research Conference           6          1  S1009 
+[02:56:05.775] Server stopped.

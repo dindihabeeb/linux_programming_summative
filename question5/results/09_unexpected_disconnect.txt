@@ -1,0 +1,40 @@
+=================================================================
+S1011 logs in, then its client process is killed (kill -9)
+=================================================================
+Connected to the University Event Registration Server.
+Enter your student ID: Authentication successful. Welcome, Kevin Ndayishimiye (S1011).
+
+Available events:
+  ID   Event                    Capacity  Registered  Places left
+  101  AI Workshop                     5           5         FULL
+  102  Cybersecurity Seminar           4           4         FULL
+  103  Research Conference             6           6         FULL
+
+[1] View events  [2] Register for an event  [3] My registrations  [4] Exit
+Choice: [client process 151 killed with SIGKILL]
+--- server log:
+[02:56:02.632] S1011 disconnected unexpectedly (connection closed without QUIT)
+[02:56:02.633] Connected clients: 0 [ ]
+=================================================================
+The server still serves other clients afterwards
+=================================================================
+Connected to the University Event Registration Server.
+Enter your student ID: Authentication successful. Welcome, Lydia Asante (S1012).
+
+Available events:
+  ID   Event                    Capacity  Registered  Places left
+  101  AI Workshop                     5           5         FULL
+  102  Cybersecurity Seminar           4           4         FULL
+  103  Research Conference             6           6         FULL
+
+[1] View events  [2] Register for an event  [3] My registrations  [4] Exit
+Choice: 
+Available events:
+  ID   Event                    Capacity  Registered  Places left
+  101  AI Workshop                     5           5         FULL
+  102  Cybersecurity Seminar           4           4         FULL
+  103  Research Conference             6           6         FULL
+
+[1] View events  [2] Register for an event  [3] My registrations  [4] Exit
+Choice: Registration session closed. Goodbye, S1012.
+

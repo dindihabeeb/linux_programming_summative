@@ -1,0 +1,98 @@
+=================================================================
+S1002 registers for 102 (capacity 4)
+=================================================================
+Connected to the University Event Registration Server.
+Enter your student ID: Authentication successful. Welcome, Brian Otieno (S1002).
+
+Available events:
+  ID   Event                    Capacity  Registered  Places left
+  101  AI Workshop                     5           1            4
+  102  Cybersecurity Seminar           4           0            4
+  103  Research Conference             6           0            6
+
+[1] View events  [2] Register for an event  [3] My registrations  [4] Exit
+Choice: Event ID to register for: Registration successful: you are registered for event 102. Places left: 3.
+
+[1] View events  [2] Register for an event  [3] My registrations  [4] Exit
+Choice: Registration session closed. Goodbye, S1002.
+
+=================================================================
+S1003 registers for 102 (capacity 4)
+=================================================================
+Connected to the University Event Registration Server.
+Enter your student ID: Authentication successful. Welcome, Chloe Mensah (S1003).
+
+Available events:
+  ID   Event                    Capacity  Registered  Places left
+  101  AI Workshop                     5           1            4
+  102  Cybersecurity Seminar           4           1            3
+  103  Research Conference             6           0            6
+
+[1] View events  [2] Register for an event  [3] My registrations  [4] Exit
+Choice: Event ID to register for: Registration successful: you are registered for event 102. Places left: 2.
+
+[1] View events  [2] Register for an event  [3] My registrations  [4] Exit
+Choice: Registration session closed. Goodbye, S1003.
+
+=================================================================
+S1004 registers for 102 (capacity 4)
+=================================================================
+Connected to the University Event Registration Server.
+Enter your student ID: Authentication successful. Welcome, David Nkurunziza (S1004).
+
+Available events:
+  ID   Event                    Capacity  Registered  Places left
+  101  AI Workshop                     5           1            4
+  102  Cybersecurity Seminar           4           2            2
+  103  Research Conference             6           0            6
+
+[1] View events  [2] Register for an event  [3] My registrations  [4] Exit
+Choice: Event ID to register for: Registration successful: you are registered for event 102. Places left: 1.
+
+[1] View events  [2] Register for an event  [3] My registrations  [4] Exit
+Choice: Registration session closed. Goodbye, S1004.
+
+=================================================================
+S1005 registers for 102 (capacity 4)
+=================================================================
+Connected to the University Event Registration Server.
+Enter your student ID: Authentication successful. Welcome, Esther Achieng (S1005).
+
+Available events:
+  ID   Event                    Capacity  Registered  Places left
+  101  AI Workshop                     5           1            4
+  102  Cybersecurity Seminar           4           3            1
+  103  Research Conference             6           0            6
+
+[1] View events  [2] Register for an event  [3] My registrations  [4] Exit
+Choice: Event ID to register for: Registration successful: you are registered for event 102. Places left: 0.
+
+[1] View events  [2] Register for an event  [3] My registrations  [4] Exit
+Choice: Registration session closed. Goodbye, S1005.
+
+=================================================================
+S1006 tries 102, which is now full
+=================================================================
+Connected to the University Event Registration Server.
+Enter your student ID: Authentication successful. Welcome, Felix Mutua (S1006).
+
+Available events:
+  ID   Event                    Capacity  Registered  Places left
+  101  AI Workshop                     5           1            4
+  102  Cybersecurity Seminar           4           4         FULL
+  103  Research Conference             6           0            6
+
+[1] View events  [2] Register for an event  [3] My registrations  [4] Exit
+Choice: Event ID to register for: Registration failed: event 102 is full.
+
+[1] View events  [2] Register for an event  [3] My registrations  [4] Exit
+Choice: 
+Available events:
+  ID   Event                    Capacity  Registered  Places left
+  101  AI Workshop                     5           1            4
+  102  Cybersecurity Seminar           4           4         FULL
+  103  Research Conference             6           0            6
+
+[1] View events  [2] Register for an event  [3] My registrations  [4] Exit
+Choice: Registration session closed. Goodbye, S1006.
+

@@ -1,0 +1,24 @@
+=================================================================
+Two students register for the LAST place of 101 at the same moment
+=================================================================
+2 students sent REGISTER 101 at the same moment:
+  S1005  -> OK REGISTERED 101 0
+  S1006  -> ERR FULL 101
+Successful registrations: 1
+Server now reports  EVENT 101|AI Workshop|5|5  (id|name|capacity|registered)
+=================================================================
+Ten students register for 103 (6 places) at the same moment
+=================================================================
+10 students sent REGISTER 103 at the same moment:
+  S1001  -> ERR FULL 103
+  S1002  -> OK REGISTERED 103 5
+  S1003  -> OK REGISTERED 103 2
+  S1004  -> ERR FULL 103
+  S1005  -> OK REGISTERED 103 4
+  S1006  -> OK REGISTERED 103 1
+  S1007  -> OK REGISTERED 103 3
+  S1008  -> OK REGISTERED 103 0
+  S1009  -> ERR FULL 103
+  S1010  -> ERR FULL 103
+Successful registrations: 6
+Server now reports  EVENT 103|Research Conference|6|6  (id|name|capacity|registered)

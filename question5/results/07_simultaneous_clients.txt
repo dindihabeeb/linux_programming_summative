@@ -1,0 +1,125 @@
+=================================================================
+Six clients connected at the same time (S1007-S1012)
+=================================================================
+--- server log while the six sessions are open:
+[02:55:58.438] Connected clients: 6 [ S1007 S1008 S1009 S1012 S1011 S1010 ]
+--- client S1007
+Connected to the University Event Registration Server.
+Enter your student ID: Authentication successful. Welcome, Grace Ishimwe (S1007).
+
+Available events:
+  ID   Event                    Capacity  Registered  Places left
+  101  AI Workshop                     5           1            4
+  102  Cybersecurity Seminar           4           4         FULL
+  103  Research Conference             6           0            6
+
+[1] View events  [2] Register for an event  [3] My registrations  [4] Exit
+Choice: 
+Available events:
+  ID   Event                    Capacity  Registered  Places left
+  101  AI Workshop                     5           1            4
+  102  Cybersecurity Seminar           4           4         FULL
+  103  Research Conference             6           0            6
+
+[1] View events  [2] Register for an event  [3] My registrations  [4] Exit
+Choice: Registration session closed. Goodbye, S1007.
+--- client S1008
+Connected to the University Event Registration Server.
+Enter your student ID: Authentication successful. Welcome, Henry Okafor (S1008).
+
+Available events:
+  ID   Event                    Capacity  Registered  Places left
+  101  AI Workshop                     5           1            4
+  102  Cybersecurity Seminar           4           4         FULL
+  103  Research Conference             6           0            6
+
+[1] View events  [2] Register for an event  [3] My registrations  [4] Exit
+Choice: 
+Available events:
+  ID   Event                    Capacity  Registered  Places left
+  101  AI Workshop                     5           1            4
+  102  Cybersecurity Seminar           4           4         FULL
+  103  Research Conference             6           0            6
+
+[1] View events  [2] Register for an event  [3] My registrations  [4] Exit
+Choice: Registration session closed. Goodbye, S1008.
+--- client S1009
+Connected to the University Event Registration Server.
+Enter your student ID: Authentication successful. Welcome, Irene Wanjiru (S1009).
+
+Available events:
+  ID   Event                    Capacity  Registered  Places left
+  101  AI Workshop                     5           1            4
+  102  Cybersecurity Seminar           4           4         FULL
+  103  Research Conference             6           0            6
+
+[1] View events  [2] Register for an event  [3] My registrations  [4] Exit
+Choice: 
+Available events:
+  ID   Event                    Capacity  Registered  Places left
+  101  AI Workshop                     5           1            4
+  102  Cybersecurity Seminar           4           4         FULL
+  103  Research Conference             6           0            6
+
+[1] View events  [2] Register for an event  [3] My registrations  [4] Exit
+Choice: Registration session closed. Goodbye, S1009.
+--- client S1010
+Connected to the University Event Registration Server.
+Enter your student ID: Authentication successful. Welcome, Joseph Habimana (S1010).
+
+Available events:
+  ID   Event                    Capacity  Registered  Places left
+  101  AI Workshop                     5           1            4
+  102  Cybersecurity Seminar           4           4         FULL
+  103  Research Conference             6           0            6
+
+[1] View events  [2] Register for an event  [3] My registrations  [4] Exit
+Choice: 
+Available events:
+  ID   Event                    Capacity  Registered  Places left
+  101  AI Workshop                     5           1            4
+  102  Cybersecurity Seminar           4           4         FULL
+  103  Research Conference             6           0            6
+
+[1] View events  [2] Register for an event  [3] My registrations  [4] Exit
+Choice: Registration session closed. Goodbye, S1010.
+--- client S1011
+Connected to the University Event Registration Server.
+Enter your student ID: Authentication successful. Welcome, Kevin Ndayishimiye (S1011).
+
+Available events:
+  ID   Event                    Capacity  Registered  Places left
+  101  AI Workshop                     5           1            4
+  102  Cybersecurity Seminar           4           4         FULL
+  103  Research Conference             6           0            6
+
+[1] View events  [2] Register for an event  [3] My registrations  [4] Exit
+Choice: 
+Available events:
+  ID   Event                    Capacity  Registered  Places left
+  101  AI Workshop                     5           1            4
+  102  Cybersecurity Seminar           4           4         FULL
+  103  Research Conference             6           0            6
+
+[1] View events  [2] Register for an event  [3] My registrations  [4] Exit
+Choice: Registration session closed. Goodbye, S1011.
+--- client S1012
+Connected to the University Event Registration Server.
+Enter your student ID: Authentication successful. Welcome, Lydia Asante (S1012).
+
+Available events:
+  ID   Event                    Capacity  Registered  Places left
+  101  AI Workshop                     5           1            4
+  102  Cybersecurity Seminar           4           4         FULL
+  103  Research Conference             6           0            6
+
+[1] View events  [2] Register for an event  [3] My registrations  [4] Exit
+Choice: 
+Available events:
+  ID   Event                    Capacity  Registered  Places left
+  101  AI Workshop                     5           1            4
+  102  Cybersecurity Seminar           4           4         FULL
+  103  Research Conference             6           0            6
+
+[1] View events  [2] Register for an event  [3] My registrations  [4] Exit
+Choice: Registration session closed. Goodbye, S1012.

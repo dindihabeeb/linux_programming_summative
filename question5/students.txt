@@ -1,0 +1,13 @@
+# Registered student IDs: "ID Full name". Only these IDs can log in.
+S1001 Amina Uwase
+S1002 Brian Otieno
+S1003 Chloe Mensah
+S1004 David Nkurunziza
+S1005 Esther Achieng
+S1006 Felix Mutua
+S1007 Grace Ishimwe
+S1008 Henry Okafor
+S1009 Irene Wanjiru
+S1010 Joseph Habimana
+S1011 Kevin Ndayishimiye
+S1012 Lydia Asante

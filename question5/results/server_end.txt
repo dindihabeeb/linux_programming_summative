@@ -1,0 +1,30 @@
+[02:56:13.858] Server listening on port 9090 (idle timeout 3 s, 15 registration(s) restored from registrations.csv)
+[02:56:13.858] ID   Event                  Capacity Registered  Students
+[02:56:13.858] 101  AI Workshop                   5          5  S1001 S1002 S1003 S1004 S1005 
+[02:56:13.858] 102  Cybersecurity Seminar         4          4  S1002 S1003 S1004 S1005 
+[02:56:13.858] 103  Research Conference           6          6  S1002 S1005 S1007 S1003 S1006 S1008 
+[02:56:14.360] Client connected from 127.0.0.1:44924 (slot 0)
+[02:56:14.360] Connected clients: 1 [ ? ]
+[02:56:14.360] AUTH ok: S1001 (Amina Uwase)
+[02:56:14.360] Connected clients: 1 [ S1001 ]
+[02:56:14.444] S1001 sent QUIT: session closed normally
+[02:56:14.445] Connected clients: 0 [ ]
+[02:56:14.450] Client connected from 127.0.0.1:44940 (slot 0)
+[02:56:14.450] Connected clients: 1 [ ? ]
+[02:56:14.450] AUTH ok: S1002 (Brian Otieno)
+[02:56:14.450] Connected clients: 1 [ S1002 ]
+[02:56:17.466] S1002 idle for 3 s: disconnected (timeout)
+[02:56:17.467] Connected clients: 0 [ ]
+[02:56:19.457] Client connected from 127.0.0.1:49310 (slot 0)
+[02:56:19.458] Connected clients: 1 [ ? ]
+[02:56:19.458] AUTH ok: S1003 (Chloe Mensah)
+[02:56:19.459] Connected clients: 1 [ S1003 ]
+[02:56:20.461] Signal 2 received: shutting down
+[02:56:20.462] S1003: session closed for server shutdown
+[02:56:20.462] Connected clients: 0 [ ]
+[02:56:20.462] All sessions closed. Final registrations:
+[02:56:20.463] ID   Event                  Capacity Registered  Students
+[02:56:20.463] 101  AI Workshop                   5          5  S1001 S1002 S1003 S1004 S1005 
+[02:56:20.463] 102  Cybersecurity Seminar         4          4  S1002 S1003 S1004 S1005 
+[02:56:20.463] 103  Research Conference           6          6  S1002 S1005 S1007 S1003 S1006 S1008 
+[02:56:20.463] Server stopped.

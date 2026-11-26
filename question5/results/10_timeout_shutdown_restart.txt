@@ -1,0 +1,50 @@
+=================================================================
+Server restarted: the saved registrations are restored (see LIST)
+=================================================================
+Connected to the University Event Registration Server.
+Enter your student ID: Authentication successful. Welcome, Amina Uwase (S1001).
+
+Available events:
+  ID   Event                    Capacity  Registered  Places left
+  101  AI Workshop                     5           5         FULL
+  102  Cybersecurity Seminar           4           4         FULL
+  103  Research Conference             6           6         FULL
+
+[1] View events  [2] Register for an event  [3] My registrations  [4] Exit
+Choice:   Your events: 101  AI Workshop
+
+[1] View events  [2] Register for an event  [3] My registrations  [4] Exit
+Choice: Registration session closed. Goodbye, S1001.
+
+=================================================================
+S1002 logs in and stays idle (server idle timeout: 3 s)
+=================================================================
+Connected to the University Event Registration Server.
+Enter your student ID: Authentication successful. Welcome, Brian Otieno (S1002).
+
+Available events:
+  ID   Event                    Capacity  Registered  Places left
+  101  AI Workshop                     5           5         FULL
+  102  Cybersecurity Seminar           4           4         FULL
+  103  Research Conference             6           6         FULL
+
+[1] View events  [2] Register for an event  [3] My registrations  [4] Exit
+Choice: 
+Session timed out: you were idle for too long.
+Registration session closed. Goodbye, S1002.
+=================================================================
+S1003 is connected when the server is stopped with Ctrl-C
+=================================================================
+Connected to the University Event Registration Server.
+Enter your student ID: Authentication successful. Welcome, Chloe Mensah (S1003).
+
+Available events:
+  ID   Event                    Capacity  Registered  Places left
+  101  AI Workshop                     5           5         FULL
+  102  Cybersecurity Seminar           4           4         FULL
+  103  Research Conference             6           6         FULL
+
+[1] View events  [2] Register for an event  [3] My registrations  [4] Exit
+Choice: 
+The server is shutting down. Please try again later.
+Registration session closed. Goodbye, S1003.

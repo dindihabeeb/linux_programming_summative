@@ -1,0 +1,24 @@
+=================================================================
+Last place of 101, two students at once, 20 fresh runs
+=================================================================
+run 1: registered for 101 = 5/5, winners of the last place = 1
+run 2: registered for 101 = 5/5, winners of the last place = 1
+run 3: registered for 101 = 5/5, winners of the last place = 1
+run 4: registered for 101 = 5/5, winners of the last place = 1
+run 5: registered for 101 = 5/5, winners of the last place = 1
+run 6: registered for 101 = 5/5, winners of the last place = 1
+run 7: registered for 101 = 5/5, winners of the last place = 1
+run 8: registered for 101 = 5/5, winners of the last place = 1
+run 9: registered for 101 = 5/5, winners of the last place = 1
+run 10: registered for 101 = 5/5, winners of the last place = 1
+run 11: registered for 101 = 5/5, winners of the last place = 1
+run 12: registered for 101 = 5/5, winners of the last place = 1
+run 13: registered for 101 = 5/5, winners of the last place = 1
+run 14: registered for 101 = 5/5, winners of the last place = 1
+run 15: registered for 101 = 5/5, winners of the last place = 1
+run 16: registered for 101 = 5/5, winners of the last place = 1
+run 17: registered for 101 = 5/5, winners of the last place = 1
+run 18: registered for 101 = 5/5, winners of the last place = 1
+run 19: registered for 101 = 5/5, winners of the last place = 1
+run 20: registered for 101 = 5/5, winners of the last place = 1
+runs with exactly one winner: 20 / 20

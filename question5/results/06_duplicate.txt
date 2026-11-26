@@ -1,0 +1,21 @@
+=================================================================
+S1001 logs in again and tries to register for 101 a second time
+=================================================================
+Connected to the University Event Registration Server.
+Enter your student ID: Authentication successful. Welcome, Amina Uwase (S1001).
+
+Available events:
+  ID   Event                    Capacity  Registered  Places left
+  101  AI Workshop                     5           1            4
+  102  Cybersecurity Seminar           4           4         FULL
+  103  Research Conference             6           0            6
+
+[1] View events  [2] Register for an event  [3] My registrations  [4] Exit
+Choice: Event ID to register for: Registration failed: you are already registered for event 101.
+
+[1] View events  [2] Register for an event  [3] My registrations  [4] Exit
+Choice:   Your events: 101  AI Workshop
+
+[1] View events  [2] Register for an event  [3] My registrations  [4] Exit
+Choice: Registration session closed. Goodbye, S1001.
+

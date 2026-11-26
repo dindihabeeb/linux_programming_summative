@@ -1,0 +1,16 @@
+=================================================================
+server_unsafe -d 200: 10 students, event 103 has 6 places
+=================================================================
+10 students sent REGISTER 103 at the same moment:
+  S1001  -> OK REGISTERED 103 5
+  S1002  -> OK REGISTERED 103 5
+  S1003  -> OK REGISTERED 103 5
+  S1004  -> OK REGISTERED 103 5
+  S1005  -> OK REGISTERED 103 5
+  S1006  -> OK REGISTERED 103 5
+  S1007  -> OK REGISTERED 103 5
+  S1008  -> OK REGISTERED 103 5
+  S1009  -> OK REGISTERED 103 5
+  S1010  -> OK REGISTERED 103 5
+Successful registrations: 10
+Server now reports  EVENT 103|Research Conference|6|1  (id|name|capacity|registered)

@@ -1,0 +1,16 @@
+=================================================================
+server -d 200: 10 students, event 103 has 6 places
+=================================================================
+10 students sent REGISTER 103 at the same moment:
+  S1001  -> OK REGISTERED 103 2
+  S1002  -> ERR FULL 103
+  S1003  -> OK REGISTERED 103 3
+  S1004  -> ERR FULL 103
+  S1005  -> OK REGISTERED 103 5
+  S1006  -> ERR FULL 103
+  S1007  -> OK REGISTERED 103 1
+  S1008  -> OK REGISTERED 103 0
+  S1009  -> ERR FULL 103
+  S1010  -> OK REGISTERED 103 4
+Successful registrations: 6
+Server now reports  EVENT 103|Research Conference|6|6  (id|name|capacity|registered)

@@ -1,0 +1,24 @@
+=================================================================
+Unknown ID, then a correct one
+=================================================================
+Connected to the University Event Registration Server.
+Enter your student ID: Authentication failed: 'X9999' is not a registered student ID. 2 attempt(s) left.
+Enter your student ID: Authentication successful. Welcome, Brian Otieno (S1002).
+
+Available events:
+  ID   Event                    Capacity  Registered  Places left
+  101  AI Workshop                     5           1            4
+  102  Cybersecurity Seminar           4           0            4
+  103  Research Conference             6           0            6
+
+[1] View events  [2] Register for an event  [3] My registrations  [4] Exit
+Choice: Registration session closed. Goodbye, S1002.
+
+=================================================================
+Three unknown IDs: the server closes the connection
+=================================================================
+Connected to the University Event Registration Server.
+Enter your student ID: Authentication failed: 'BAD1' is not a registered student ID. 2 attempt(s) left.
+Enter your student ID: Authentication failed: 'BAD2' is not a registered student ID. 1 attempt(s) left.
+Enter your student ID: Authentication failed: too many attempts. The server closed the connection.
+
