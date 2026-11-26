@@ -1,0 +1,40 @@
+running build_ext
+/work/sensor_processor.cpython-312-aarch64-linux-gnu.so
+Help on module sensor_processor:
+
+NAME
+    sensor_processor - Native C filtering and analysis of IoT sensor readings.
+
+FUNCTIONS
+    count_outliers(...)
+        count_outliers(data, minimum, maximum) -> int
+
+        Return how many readings are below minimum or above maximum.
+
+    filter_readings(...)
+        filter_readings(data, minimum, maximum) -> list
+
+        Return a new list with the readings x of data (a list or tuple of
+        numbers) such that minimum <= x <= maximum, in their original order.
+
+    maximum_difference(...)
+        maximum_difference(data) -> float
+
+        Return max(data) - min(data). data must not be empty.
+
+    moving_average(...)
+        moving_average(data, window) -> list
+
+        Return the averages of every run of `window` consecutive readings
+        (len(data) - window + 1 values). 1 <= window <= len(data).
+
+    sensor_summary(...)
+        sensor_summary(data) -> dict
+
+        Return {'samples', 'minimum', 'maximum', 'average', 'above_average'}.
+        above_average counts the readings strictly greater than the average.
+
+FILE
+    /work/sensor_processor.cpython-312-aarch64-linux-gnu.so
+
+
