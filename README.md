@@ -1,5 +1,9 @@
 # Linux Programming: Summative Project
 
+## Demo
+[![Video Title](https://img.youtube.com/vi/gOMSi0kAT0M/0.jpg)](https://www.youtube.com/watch?v=gOMSi0kAT0M)
+
+
 Five projects: ELF analysis, x86-64 assembly, a Python C extension,
 POSIX threads and TCP sockets. Each folder has the source code, a script
 that builds and runs it, the saved output, and a report.
