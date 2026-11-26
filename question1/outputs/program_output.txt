@@ -1,0 +1,13 @@
+$ ./program
+Opening balance: 500.00
+#1001  deposit       1200.00   balance   1700.00
+#1002  withdrawal     250.50   balance   1449.50
+#1003  deposit        300.00   balance   1749.50
+#1004  withdrawal    2000.00   REJECTED: insufficient funds
+#1005  withdrawal     125.25   balance   1624.25
+#1006  deposit         75.75   balance   1700.00
+----------------------------------------------
+Transactions processed : 6 (1 rejected)
+Total deposits         :   1575.75
+Total withdrawals      :    375.75
+Final account balance  :   1700.00

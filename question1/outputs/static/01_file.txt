@@ -1,0 +1,4 @@
+program: ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, BuildID[sha1]=e1c2476fd7ce6ef62a6919061667ec42dfcdf3e7, for GNU/Linux 3.2.0, stripped
+program_debug: ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, BuildID[sha1]=bf269d52d49860885678c2ff739f7b5933c632da, for GNU/Linux 3.2.0, with debug_info, not stripped
+-rwxr-xr-x 1 502 dialout 14480 Nov 26 02:56 program
+-rwxr-xr-x 1 502 dialout 18992 Nov 26 02:56 program_debug

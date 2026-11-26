@@ -1,0 +1,218 @@
+
+===== 1. Breakpoints: _start, main, a user-defined function =====
+Breakpoint 1 at 0x10e0
+Breakpoint 2 at 0x165a: file program.c, line 122.
+Breakpoint 3 at 0x131a: file program.c, line 73.
+Num     Type           Disp Enb Address            What
+1       breakpoint     keep y   0x00000000000010e0 <_start>
+2       breakpoint     keep y   0x000000000000165a in main at program.c:122
+3       breakpoint     keep y   0x000000000000131a in process_transactions at program.c:73
+
+===== 2a. First stop: _start of the dynamic linker (ld-linux) =====
+The program is dynamically linked, so the kernel starts the
+interpreter /lib64/ld-linux-x86-64.so.2 first, not the program.
+
+Breakpoint 1.2, 0x00007ffff7fe4530 in _start () from /lib64/ld-linux-x86-64.so.2
+#0  0x00007ffff7fe4530 in _start () from /lib64/ld-linux-x86-64.so.2
+rip            0x7ffff7fe4530      0x7ffff7fe4530 <_start>
+rsp            0x7fffffffed60      0x7fffffffed60
+--- argc and argv[0] on the stack, as the kernel left them:
+0x7fffffffed60:	0x0000000000000001	0x00007fffffffef4f
+0x7fffffffef4f:	"/work/program_debug"
+
+===== 2b. Second stop: _start of the program (ELF entry point) =====
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib/x86_64-linux-gnu/libthread_db.so.1".
+
+Breakpoint 1.1, 0x00005555555550e0 in _start ()
+#0  0x00005555555550e0 in _start ()
+rip            0x5555555550e0      0x5555555550e0 <_start>
+rsp            0x7fffffffed60      0x7fffffffed60
+rdx            0x7ffff7fca380      140737353917312
+_dl_fini in section .text of /lib64/ld-linux-x86-64.so.2
+--- _start passes main's address to __libc_start_main:
+=> 0x5555555550e0 <_start>:	endbr64
+   0x5555555550e4 <_start+4>:	xor    ebp,ebp
+   0x5555555550e6 <_start+6>:	mov    r9,rdx
+   0x5555555550e9 <_start+9>:	pop    rsi
+   0x5555555550ea <_start+10>:	mov    rdx,rsp
+   0x5555555550ed <_start+13>:	and    rsp,0xfffffffffffffff0
+   0x5555555550f1 <_start+17>:	push   rax
+   0x5555555550f2 <_start+18>:	push   rsp
+   0x5555555550f3 <_start+19>:	xor    r8d,r8d
+   0x5555555550f6 <_start+22>:	xor    ecx,ecx
+   0x5555555550f8 <_start+24>:	lea    rdi,[rip+0x54f]        # 0x55555555564e <main>
+   0x5555555550ff <_start+31>:	call   QWORD PTR [rip+0x2ed3]        # 0x555555557fd8
+
+===== 3. Stopped at main =====
+
+Breakpoint 2, main () at program.c:122
+122		int count = NUM_TRANSACTIONS;
+#0  main () at program.c:122
+--- global variables before any transaction:
+$1 = 500
+$2 = 0
+$3 = 0
+$4 = (double *) 0x555555558010 <balance>
+$5 = (double *) 0x555555558020 <total_deposits>
+balance in section .data of /work/program_debug
+total_deposits in section .bss of /work/program_debug
+--- dynamic linking: the GOT slots of free, puts, printf, malloc, perror
+--- (file offset 0x3fb0) now hold the libc addresses written by ld.so:
+0x555555557fb0 <free@got.plt>:	0x7ffff7e54e10 <__GI___libc_free>	0x7ffff7e2ecc0 <__GI__IO_puts>
+0x555555557fc0 <printf@got.plt>:	0x7ffff7e07100 <__printf>	0x7ffff7e54730 <__GI___libc_malloc>
+0x555555557fd0 <perror@got.plt>:	0x7ffff7dcfa93 <__GI_perror>
+--- and the printf@plt stub (offset 0x10b0) jumps through its slot:
+   0x5555555550b0 <printf@plt>:	endbr64
+   0x5555555550b4 <printf@plt+4>:	jmp    QWORD PTR [rip+0x2f06]        # 0x555555557fc0 <printf@got.plt>
+--- main's locals before they are set (stack garbage):
+list = 0x7fffffffed68
+count = 32767
+--- run 3 lines: count = 6, printf, list = create_transactions(6)
+124		printf("Opening balance: %.2f\n", balance);
+125		list = create_transactions(count);
+126		if (list == NULL)
+list = 0x55555555b2b0
+count = 6
+$6 = (int *) 0x7fffffffec34
+$7 = (transaction_t **) 0x7fffffffec38
+$8 = (void *) 0x7fffffffec30
+$9 = (void *) 0x7fffffffec40
+
+===== 4. Stopped in process_transactions (user-defined function) =====
+
+Breakpoint 3, process_transactions (list=0x55555555b2b0, count=6) at program.c:73
+73		for (i = 0; i < count; i++)
+--- the call stack:
+#0  process_transactions (list=0x55555555b2b0, count=6) at program.c:73
+#1  0x00005555555556bd in main () at program.c:131
+Stack level 0, frame at 0x7fffffffec30:
+ rip = 0x55555555531a in process_transactions (program.c:73); saved rip = 0x5555555556bd
+ called by frame at 0x7fffffffec50
+ source language c.
+ Arglist at 0x7fffffffec20, args: list=0x55555555b2b0, count=6
+ Locals at 0x7fffffffec20, Previous frame's sp is 0x7fffffffec30
+ Saved registers:
+  rbp at 0x7fffffffec20, rip at 0x7fffffffec28
+--- the heap records (list points into the heap):
+$10 = (transaction_t *) 0x55555555b2b0
+$11 = {{
+    id = 1001,
+    amount = 1200,
+    type = 68 'D'
+  }, {
+    id = 1002,
+    amount = 250.5,
+    type = 87 'W'
+  }, {
+    id = 1003,
+    amount = 300,
+    type = 68 'D'
+  }, {
+    id = 1004,
+    amount = 2000,
+    type = 87 'W'
+  }, {
+    id = 1005,
+    amount = 125.25,
+    type = 87 'W'
+  }, {
+    id = 1006,
+    amount = 75.75,
+    type = 68 'D'
+  }}
+$12 = 24
+$13 = (double *) 0x55555555b2d0
+$14 = 0x55555555b2d8 "W"
+0x55555555b2b0:	0x00000000000003e9	0x4092c00000000000
+0x55555555b2c0:	0x0000000000000044	0x00000000000003ea
+0x55555555b2d0:	0x406f500000000000	0x0000000000000057
+0x55555555b2e0:	0x00000000000003eb	0x4072c00000000000
+0x55555555b2f0:	0x0000000000000044	0x00000000000003ec
+0x55555555b300:	0x409f400000000000	0x0000000000000057
+0x55555555b310:	0x00000000000003ed	0x405f500000000000
+0x55555555b320:	0x0000000000000057	0x00000000000003ee
+0x55555555b330:	0x4052f00000000000	0x0000000000000044
+--- local variable on the stack (loop counter i) and its address:
+i = 21845
+$15 = (int *) 0x7fffffffec1c
+--- the caller's frame (main), further up the stack:
+#1  0x00005555555556bd in main () at program.c:131
+131		process_transactions(list, count);
+list = 0x55555555b2b0
+count = 6
+$16 = (int *) 0x7fffffffec34
+#0  process_transactions (list=0x55555555b2b0, count=6) at program.c:73
+73		for (i = 0; i < count; i++)
+
+===== 5. Watching the loop and the global variable change =====
+Breakpoint 4 at 0x555555555326: file program.c, line 75.
+
+Breakpoint 4, process_transactions (list=0x55555555b2b0, count=6) at program.c:75
+75			if (list[i].type == 'D')
+$17 = 0
+$18 = {
+  id = 1001,
+  amount = 1200,
+  type = 68 'D'
+}
+$19 = 500
+
+Breakpoint 4, process_transactions (list=0x55555555b2b0, count=6) at program.c:75
+75			if (list[i].type == 'D')
+$20 = 1
+$21 = {
+  id = 1002,
+  amount = 250.5,
+  type = 87 'W'
+}
+$22 = 1700
+--- finish the function: all transactions applied
+main () at program.c:132
+132		print_summary(count);
+$23 = 1700
+$24 = 1575.75
+$25 = 375.75
+$26 = 1
+
+===== 6. Where each kind of memory lives =====
+process 72
+Mapped address spaces:
+
+          Start Addr           End Addr       Size     Offset  Perms  objfile
+      0x555555554000     0x555555555000     0x1000        0x0  r--p   /work/program_debug
+      0x555555555000     0x555555556000     0x1000     0x1000  r-xp   /work/program_debug
+      0x555555556000     0x555555557000     0x1000     0x2000  r--p   /work/program_debug
+      0x555555557000     0x555555558000     0x1000     0x2000  r--p   /work/program_debug
+      0x555555558000     0x555555559000     0x1000     0x3000  rw-p   /work/program_debug
+      0x555555559000     0x55555557a000    0x21000        0x0  rw-p   [heap]
+      0x7ffff7da4000     0x7ffff7da7000     0x3000        0x0  rw-p   
+      0x7ffff7da7000     0x7ffff7dcf000    0x28000        0x0  r--p   /usr/lib/x86_64-linux-gnu/libc.so.6
+      0x7ffff7dcf000     0x7ffff7f58000   0x189000    0x28000  r-xp   /usr/lib/x86_64-linux-gnu/libc.so.6
+      0x7ffff7f58000     0x7ffff7fa7000    0x4f000   0x1b1000  r--p   /usr/lib/x86_64-linux-gnu/libc.so.6
+      0x7ffff7fa7000     0x7ffff7fab000     0x4000   0x1ff000  r--p   /usr/lib/x86_64-linux-gnu/libc.so.6
+      0x7ffff7fab000     0x7ffff7fad000     0x2000   0x203000  rw-p   /usr/lib/x86_64-linux-gnu/libc.so.6
+      0x7ffff7fad000     0x7ffff7fba000     0xd000        0x0  rw-p   
+      0x7ffff7fbd000     0x7ffff7fbf000     0x2000        0x0  rw-p   
+      0x7ffff7fbf000     0x7ffff7fc3000     0x4000        0x0  r--p   [vvar]
+      0x7ffff7fc3000     0x7ffff7fc5000     0x2000        0x0  r-xp   [vdso]
+      0x7ffff7fc5000     0x7ffff7fc6000     0x1000        0x0  r--p   /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+      0x7ffff7fc6000     0x7ffff7ff1000    0x2b000     0x1000  r-xp   /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+      0x7ffff7ff1000     0x7ffff7ffb000     0xa000    0x2c000  r--p   /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+      0x7ffff7ffb000     0x7ffff7ffd000     0x2000    0x36000  r--p   /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+      0x7ffff7ffd000     0x7ffff7fff000     0x2000    0x38000  rw-p   /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+      0x7ffffffde000     0x7ffffffff000    0x21000        0x0  rw-p   [stack]
+  0xffffffffff600000 0xffffffffff601000     0x1000        0x0  --xp   [vsyscall]
+Opening balance: 500.00
+#1001  deposit       1200.00   balance   1700.00
+#1002  withdrawal     250.50   balance   1449.50
+#1003  deposit        300.00   balance   1749.50
+#1004  withdrawal    2000.00   REJECTED: insufficient funds
+#1005  withdrawal     125.25   balance   1624.25
+#1006  deposit         75.75   balance   1700.00
+----------------------------------------------
+Transactions processed : 6 (1 rejected)
+Total deposits         :   1575.75
+Total withdrawals      :    375.75
+Final account balance  :   1700.00
+[Inferior 1 (process 72) exited normally]

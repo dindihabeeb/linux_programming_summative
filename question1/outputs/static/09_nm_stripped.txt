@@ -1,0 +1,2 @@
+$ nm program
+nm: program: no symbols
