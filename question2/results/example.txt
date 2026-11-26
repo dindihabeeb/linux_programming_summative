@@ -1,0 +1,8 @@
+$ ./sensor tests/example.txt
+Total records: 6
+Valid measurements: 4
+Invalid measurements: 2
+Sum of valid measurements: 115
+Minimum measurement: 18
+Maximum measurement: 42
+exit status: 0

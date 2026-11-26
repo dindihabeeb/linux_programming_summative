@@ -1,0 +1,8 @@
+$ ./sensor tests/no_newline.txt
+Total records: 2
+Valid measurements: 2
+Invalid measurements: 0
+Sum of valid measurements: 30
+Minimum measurement: 10
+Maximum measurement: 20
+exit status: 0

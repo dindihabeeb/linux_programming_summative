@@ -1,0 +1,3 @@
+$ ./sensor tests
+Error: cannot read tests (errno 21)
+exit status: 1

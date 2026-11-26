@@ -1,0 +1,3 @@
+$ ./sensor tests/does_not_exist.txt
+Error: cannot open tests/does_not_exist.txt (errno 2)
+exit status: 1

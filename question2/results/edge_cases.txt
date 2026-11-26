@@ -1,0 +1,8 @@
+$ ./sensor tests/edge_cases.txt
+Total records: 9
+Valid measurements: 2
+Invalid measurements: 7
+Sum of valid measurements: 42
+Minimum measurement: 0
+Maximum measurement: 42
+exit status: 0
